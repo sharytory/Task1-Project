@@ -13,6 +13,6 @@ It uses the MVC approach where:
 2. Now open the http://localhost:8080/greeting url. This sends the request to the **controller** which processes it and makes **Thymeleaf(view)** render the html page.
 3. To have your name on the page you need to add a name parameter to your url like this: http://localhost:8080/greeting?name=senya.
 
-This is an example of how this will look:
+This is an example of how that will look:
 
 ![Page](screenshots/Screenshot_1.png)
