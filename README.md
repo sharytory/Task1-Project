@@ -14,4 +14,5 @@ It uses the MVC approach where:
 3. To have your name on the page you need to add a name parameter to your url like this: http://localhost:8080/greeting?name=senya.
 
 This is an example of how this will look:
+
 ![Page](screenshots/Screenshot_1.png)
